@@ -402,4 +402,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,12,20,30&height=120&section=footer&animation=fadeIn" alt="footer" width="100%" />
 </p>
 
-<p align="center"><sub>&copy; Md Anik Hasan &middot; Sawlper &middot; SoctuKit v1.0.1</sub></p>
+<p align="center">
+  <sub>Built and maintained by <strong>MD Anik Hasan (Sawlper)</strong>.<br />If you want to reach me, <a href="https://mdanikhasan.com">mdanikhasan.com</a> has every way.</sub>
+</p>
+
