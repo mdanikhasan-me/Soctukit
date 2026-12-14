@@ -37,7 +37,7 @@
   <a href="https://github.com/mdanikhasan-dev/Soctukit/blob/main/LICENSE">
     <img src="https://img.shields.io/badge/Read-License-E11D48?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=0F172A" alt="License" />
   </a>
-  <a href="https://www.mdanikhasan.com">
+  <a href="https://mdanikhasan.com">
     <img src="https://img.shields.io/badge/Visit-Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0F172A" alt="Website" />
   </a>
 </p>
@@ -64,7 +64,7 @@
 <p>This repository is the public release page. Source code is not included.</p>
 
 <blockquote>
-  <strong>Note for readers on the website:</strong> every image in this README is loaded from an absolute URL, so the page renders the same on GitHub and on <a href="https://www.mdanikhasan.com">mdanikhasan.com</a>.
+  <strong>Note for readers on the website:</strong> every image in this README is loaded from an absolute URL, so the page renders the same on GitHub and on <a href="https://mdanikhasan.com">mdanikhasan.com</a>.
 </blockquote>
 
 <br />
@@ -364,7 +364,7 @@
 <h2 id="support">Support</h2>
 
 <p align="center">
-  <a href="https://www.mdanikhasan.com">
+  <a href="https://mdanikhasan.com">
     <img src="https://img.shields.io/badge/Website-mdanikhasan.com-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0F172A" alt="Website" />
   </a>
   <a href="mailto:anikhasan2@iCloud.com">
@@ -379,7 +379,7 @@
   <tbody>
     <tr><td><strong>Developer</strong></td><td>Md Anik Hasan</td></tr>
     <tr><td><strong>Company</strong></td><td>Sawlper</td></tr>
-    <tr><td><strong>Website</strong></td><td><a href="https://www.mdanikhasan.com">https://www.mdanikhasan.com</a></td></tr>
+    <tr><td><strong>Website</strong></td><td><a href="https://mdanikhasan.com">https://mdanikhasan.com</a></td></tr>
     <tr><td><strong>Email</strong></td><td><a href="mailto:anikhasan2@iCloud.com">anikhasan2@iCloud.com</a></td></tr>
   </tbody>
 </table>
@@ -403,6 +403,6 @@
 </p>
 
 <p align="center">
-  <sub>Built and maintained by <strong>MD Anik Hasan (Sawlper)</strong>.<br />If you want to reach me, <a href="https://www.mdanikhasan.com">mdanikhasan.com</a> has every way.</sub>
+  <sub>Built and maintained by <strong>MD Anik Hasan (Sawlper)</strong>.<br />If you want to reach me, <a href="https://mdanikhasan.com">mdanikhasan.com</a> has every way.</sub>
 </p>
 
