@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mdanikhasan-dev/Soctukit/main/assets/soctukit-banner.png" alt="SoctuKit banner" width="100%" />
+  <img src="https://raw.githubusercontent.com/mdanikhasan-me/Soctukit/main/assets/soctukit-banner.png" alt="SoctuKit banner" width="100%" />
 </p>
 
 <p align="center">
@@ -22,22 +22,22 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Publisher-Sawlper-F59E0B?style=flat-square&labelColor=0F172A" alt="Publisher" />
-  <img src="https://img.shields.io/badge/Author-Md%20Anik%20Hasan-EC4899?style=flat-square&labelColor=0F172A" alt="Author" />
+  <img src="https://img.shields.io/badge/Author-MD%20Anik%20Hasan-EC4899?style=flat-square&labelColor=0F172A" alt="Author" />
   <img src="https://img.shields.io/badge/Status-Stable-10B981?style=flat-square&labelColor=0F172A" alt="Status" />
   <img src="https://img.shields.io/badge/Release-v1.0.1-0EA5E9?style=flat-square&labelColor=0F172A" alt="Release" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/mdanikhasan-dev/Soctukit/releases/download/v1.0.1/SoctuKitSetup.exe">
+  <a href="https://github.com/mdanikhasan-me/Soctukit/releases/download/v1.0.1/SoctuKitSetup.exe">
     <img src="https://img.shields.io/badge/Download-SoctuKitSetup.exe-2563EB?style=for-the-badge&logo=windows&logoColor=white&labelColor=0F172A" alt="Download installer" />
   </a>
-  <a href="https://github.com/mdanikhasan-dev/Soctukit/releases/download/v1.0.1/SoctuKitSetup.exe.sha256.txt">
+  <a href="https://github.com/mdanikhasan-me/Soctukit/releases/download/v1.0.1/SoctuKitSetup.exe.sha256.txt">
     <img src="https://img.shields.io/badge/Verify-SHA--256-0F766E?style=for-the-badge&logo=keybase&logoColor=white&labelColor=0F172A" alt="Verify SHA-256" />
   </a>
-  <a href="https://github.com/mdanikhasan-dev/Soctukit/blob/main/LICENSE">
+  <a href="https://github.com/mdanikhasan-me/Soctukit/blob/main/LICENSE">
     <img src="https://img.shields.io/badge/Read-License-E11D48?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=0F172A" alt="License" />
   </a>
-  <a href="https://mdanikhasan.com">
+  <a href="https://mdanikhasan.com/">
     <img src="https://img.shields.io/badge/Visit-Website-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0F172A" alt="Website" />
   </a>
 </p>
@@ -63,9 +63,7 @@
 
 <p>This repository is the public release page. Source code is not included.</p>
 
-<blockquote>
-  <strong>Note for readers on the website:</strong> every image in this README is loaded from an absolute URL, so the page renders the same on GitHub and on <a href="https://mdanikhasan.com">mdanikhasan.com</a>.
-</blockquote>
+<p>I wrote about <a href="https://mdanikhasan.com/work/soctukit/">how I built the Windows app</a> and <a href="https://mdanikhasan.com/writing/desktop-tools-in-winui-3/">what I learned working with WinUI 3</a>.</p>
 
 <br />
 
@@ -169,7 +167,7 @@
 <h3>Accounts</h3>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mdanikhasan-dev/Soctukit/main/assets/previews/accounts-preview.png" alt="SoctuKit accounts preview" width="96%" />
+  <img src="https://raw.githubusercontent.com/mdanikhasan-me/Soctukit/main/assets/previews/accounts-preview.png" alt="SoctuKit accounts preview" width="96%" />
 </p>
 
 <p align="center"><sub>Connect, reconnect, or disconnect saved access from one panel.</sub></p>
@@ -177,7 +175,7 @@
 <h3>Settings</h3>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mdanikhasan-dev/Soctukit/main/assets/previews/settings-preview.png" alt="SoctuKit settings preview" width="96%" />
+  <img src="https://raw.githubusercontent.com/mdanikhasan-me/Soctukit/main/assets/previews/settings-preview.png" alt="SoctuKit settings preview" width="96%" />
 </p>
 
 <p align="center"><sub>Appearance, tray, and startup behavior without digging through Windows settings.</sub></p>
@@ -248,7 +246,7 @@
 <h2 id="download">Download</h2>
 
 <p align="center">
-  <a href="https://github.com/mdanikhasan-dev/Soctukit/releases/download/v1.0.1/SoctuKitSetup.exe">
+  <a href="https://github.com/mdanikhasan-me/Soctukit/releases/download/v1.0.1/SoctuKitSetup.exe">
     <img src="https://img.shields.io/badge/Download-SoctuKitSetup.exe-2563EB?style=for-the-badge&logo=windows&logoColor=white&labelColor=0F172A" alt="Download installer" />
   </a>
 </p>
@@ -272,10 +270,10 @@
 <h3>Direct links</h3>
 
 <ul>
-  <li>Release page: <a href="https://github.com/mdanikhasan-dev/Soctukit/releases/tag/v1.0.1">https://github.com/mdanikhasan-dev/Soctukit/releases/tag/v1.0.1</a></li>
-  <li>Installer: <a href="https://github.com/mdanikhasan-dev/Soctukit/releases/download/v1.0.1/SoctuKitSetup.exe">https://github.com/mdanikhasan-dev/Soctukit/releases/download/v1.0.1/SoctuKitSetup.exe</a></li>
-  <li>Checksum: <a href="https://github.com/mdanikhasan-dev/Soctukit/releases/download/v1.0.1/SoctuKitSetup.exe.sha256.txt">https://github.com/mdanikhasan-dev/Soctukit/releases/download/v1.0.1/SoctuKitSetup.exe.sha256.txt</a></li>
-  <li>License: <a href="https://github.com/mdanikhasan-dev/Soctukit/blob/main/LICENSE">https://github.com/mdanikhasan-dev/Soctukit/blob/main/LICENSE</a></li>
+  <li>Release page: <a href="https://github.com/mdanikhasan-me/Soctukit/releases/tag/v1.0.1">https://github.com/mdanikhasan-me/Soctukit/releases/tag/v1.0.1</a></li>
+  <li>Installer: <a href="https://github.com/mdanikhasan-me/Soctukit/releases/download/v1.0.1/SoctuKitSetup.exe">https://github.com/mdanikhasan-me/Soctukit/releases/download/v1.0.1/SoctuKitSetup.exe</a></li>
+  <li>Checksum: <a href="https://github.com/mdanikhasan-me/Soctukit/releases/download/v1.0.1/SoctuKitSetup.exe.sha256.txt">https://github.com/mdanikhasan-me/Soctukit/releases/download/v1.0.1/SoctuKitSetup.exe.sha256.txt</a></li>
+  <li>License: <a href="https://github.com/mdanikhasan-me/Soctukit/blob/main/LICENSE">https://github.com/mdanikhasan-me/Soctukit/blob/main/LICENSE</a></li>
 </ul>
 
 <h3>Verify the installer in PowerShell</h3>
@@ -357,29 +355,29 @@
   <li>claim it as your own work</li>
 </ul>
 
-<p>Full license: <a href="https://github.com/mdanikhasan-dev/Soctukit/blob/main/LICENSE">https://github.com/mdanikhasan-dev/Soctukit/blob/main/LICENSE</a></p>
+<p>Full license: <a href="https://github.com/mdanikhasan-me/Soctukit/blob/main/LICENSE">https://github.com/mdanikhasan-me/Soctukit/blob/main/LICENSE</a></p>
 
 <br />
 
 <h2 id="support">Support</h2>
 
 <p align="center">
-  <a href="https://mdanikhasan.com">
+  <a href="https://mdanikhasan.com/">
     <img src="https://img.shields.io/badge/Website-mdanikhasan.com-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0F172A" alt="Website" />
   </a>
   <a href="mailto:anikhasan2@iCloud.com">
     <img src="https://img.shields.io/badge/Email-anikhasan2%40iCloud.com-2563EB?style=for-the-badge&logo=maildotru&logoColor=white&labelColor=0F172A" alt="Email" />
   </a>
-  <a href="https://github.com/mdanikhasan-dev">
-    <img src="https://img.shields.io/badge/GitHub-mdanikhasan--dev-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0F172A" alt="GitHub" />
+  <a href="https://github.com/mdanikhasan-me">
+    <img src="https://img.shields.io/badge/GitHub-mdanikhasan--me-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=0F172A" alt="GitHub" />
   </a>
 </p>
 
 <table align="center">
   <tbody>
-    <tr><td><strong>Developer</strong></td><td>Md Anik Hasan</td></tr>
+    <tr><td><strong>Developer</strong></td><td><a href="https://mdanikhasan.com/about/">MD Anik Hasan</a></td></tr>
     <tr><td><strong>Company</strong></td><td>Sawlper</td></tr>
-    <tr><td><strong>Website</strong></td><td><a href="https://mdanikhasan.com">https://mdanikhasan.com</a></td></tr>
+    <tr><td><strong>Website</strong></td><td><a href="https://mdanikhasan.com/">https://mdanikhasan.com</a></td></tr>
     <tr><td><strong>Email</strong></td><td><a href="mailto:anikhasan2@iCloud.com">anikhasan2@iCloud.com</a></td></tr>
   </tbody>
 </table>
@@ -403,6 +401,6 @@
 </p>
 
 <p align="center">
-  <sub>Built and maintained by <strong>MD Anik Hasan (Sawlper)</strong>.<br />If you want to reach me, <a href="https://mdanikhasan.com">mdanikhasan.com</a> has every way.</sub>
+  <sub>Built and maintained by <strong>MD Anik Hasan (Sawlper)</strong>.<br />I also build <a href="https://mdanikhasan.com/services/custom-software-development/">custom Windows apps</a>.</sub>
 </p>
 
